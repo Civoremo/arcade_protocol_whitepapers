@@ -6,6 +6,6 @@
 
 This documentation is organized into three companion whitepapers, each aligned with a layer of the live protocol implementation:
 
-1. [**User Frontend & Platform**](./whitepapers/user-frontend.md) — Product overview (PrizeCadia), ecosystem participants, competition modes (`NORMAL`, `DAILY`, `EVENT`), session lifecycle, gasless UX, anti-cheat overview, and the v2 developer platform roadmap.
-2. [**Backend Architecture**](./whitepapers/backend.md) — Off-chain execution and verification services (`v3.2.x` specification), 60 Hz anti-cheat, RNG and deterministic WASM replay verification, canonical ordering and reorg-aware indexing, payout computation, and isolated third-party game hosting.
-3. [**Smart Contracts & Economics**](./whitepapers/smart-contracts.md) — Hub-and-spoke UUPS contract architecture (`ArcadeCore`, `ArcadeBadges`, and companion contracts), USDC-native credit accounting and 30% / 30% / 40% revenue splits, Aave V3 yield strategies, gasless relayer approvals, governance, and security model.
+1. [**User Frontend & Platform**](./whitepapers/user-frontend/README.md) — Product overview (PrizeCadia), ecosystem participants, competition modes (`NORMAL`, `DAILY`, `EVENT`), session lifecycle, gasless UX, anti-cheat overview, and the v2 developer platform roadmap.
+2. [**Backend Architecture**](./whitepapers/backend/README.md) — Off-chain execution and verification services (`v3.2.x` specification), 60 Hz anti-cheat, RNG and deterministic WASM replay verification, canonical ordering and reorg-aware indexing, payout computation, and isolated third-party game hosting.
+3. [**Smart Contracts & Economics**](./whitepapers/smart-contracts/README.md) — Hub-and-spoke UUPS contract architecture (`ArcadeCore`, `ArcadeBadges`, and companion contracts), USDC-native credit accounting and 30% / 30% / 40% revenue splits, Aave V3 yield strategies, gasless relayer approvals, governance, and security model.
